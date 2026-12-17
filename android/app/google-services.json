@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "28156945073",
+    "project_id": "notes-cloud-ghazal",
+    "storage_bucket": "notes-cloud-ghazal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28156945073:android:f5e67ca68805b515d0b890",
+        "android_client_info": {
+          "package_name": "com.example.bizcard_cloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSJcxLHPzpwmQRY9G7vGGTJemQZur2iZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28156945073:android:025c7e92f489c63cd0b890",
+        "android_client_info": {
+          "package_name": "com.example.notes_cloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSJcxLHPzpwmQRY9G7vGGTJemQZur2iZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
